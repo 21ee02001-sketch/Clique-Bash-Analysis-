@@ -1,0 +1,11 @@
+user_id,username,total_sessions,total_page_views,total_purchases,engagement_score
+6,sarah_jones,3,10,2,14.0
+2,priya_kumar,3,11,1,11.5
+1,alex_smith,3,9,1,10.5
+4,maria_garcia,2,6,1,8.0
+3,john_doe,3,7,0,6.5
+8,emma_wilson,1,4,1,6.0
+5,wei_chen,2,4,0,4.0
+7,raj_patel,1,2,0,2.0
+9,lucas_silva,1,2,0,2.0
+10,nina_anderson,1,2,0,2.0

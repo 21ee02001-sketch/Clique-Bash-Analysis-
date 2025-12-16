@@ -1,0 +1,6 @@
+stage,users,previous_stage_users,drop_off_rate_percentage
+"Total Sessions",20,NULL,NULL
+"Product Views",20,20,0.00
+"Add to Cart",7,20,65.00
+Checkout,5,7,28.57
+"Purchase Complete",6,5,-20.00

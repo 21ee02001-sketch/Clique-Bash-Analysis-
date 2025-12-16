@@ -1,0 +1,4 @@
+device_type,total_sessions,total_page_views,avg_pages_per_session,avg_time_per_page_seconds
+Desktop,9,24,2.67,133.1
+Mobile,9,27,3,121.9
+Tablet,2,6,3,123.3

@@ -1,0 +1,16 @@
+product_id,product_name,category_id,price
+1,"iPhone 15 Pro",6,999.99
+2,"Samsung Galaxy S24",6,899.99
+3,"MacBook Pro 16",7,2499.99
+4,"Dell XPS 15",7,1799.99
+5,"Men Cotton T-Shirt",8,29.99
+6,"Men Denim Jeans",8,59.99
+7,"Women Summer Dress",9,79.99
+8,"Women Leather Jacket",9,199.99
+9,"Wooden Coffee Table",10,299.99
+10,"Ergonomic Office Chair",10,399.99
+11,"Running Shoes",4,89.99
+12,"Yoga Mat",4,34.99
+13,"Best Seller Novel",5,14.99
+14,"Programming Guide",5,49.99
+15,"Wireless Earbuds",1,149.99

@@ -1,0 +1,16 @@
+{
+  "name": "Warm Gradient Coral Theme",
+  "dataColors": ["#9146FF", "#E91E63", "#FF7F50", "#FFDAB9", "#FFFFFF"],
+  "background": "#FFFFFF",
+  "foreground": "#333333",
+  "tableAccent": "#9146FF",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{"color": {"solid": {"color": "#9146FF"}}}],
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "border": [{"color": {"solid": {"color": "#FFDAB9"}}}]
+      }
+    }
+  }
+}

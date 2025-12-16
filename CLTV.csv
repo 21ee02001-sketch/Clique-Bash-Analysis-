@@ -1,0 +1,6 @@
+age_group,country,customers,total_purchases,total_revenue,avg_purchases_per_customer,avg_customer_lifetime_value
+18-24,India,1,1,1149.98,1.00,1149.98
+25-34,USA,1,1,999.99,1.00,999.99
+25-34,Canada,1,1,399.99,1.00,399.99
+25-34,Spain,1,1,279.97,1.00,279.97
+18-24,USA,1,1,149.98,2.00,149.98

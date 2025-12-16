@@ -1,0 +1,11 @@
+user_id,username,email,registration_date,country,age_group
+1,alex_smith,alex@email.com,2024-01-15,USA,25-34
+2,priya_kumar,priya@email.com,2024-01-20,India,18-24
+3,john_doe,john@email.com,2024-02-10,UK,35-44
+4,maria_garcia,maria@email.com,2024-02-15,Spain,25-34
+5,wei_chen,wei@email.com,2024-03-01,China,25-34
+6,sarah_jones,sarah@email.com,2024-03-10,USA,18-24
+7,raj_patel,raj@email.com,2024-04-05,India,35-44
+8,emma_wilson,emma@email.com,2024-04-20,Canada,25-34
+9,lucas_silva,lucas@email.com,2024-05-15,Brazil,18-24
+10,nina_anderson,nina@email.com,2024-06-01,USA,45-54

@@ -1,0 +1,11 @@
+category_id,category_name,parent_category_id
+1,Electronics,NULL
+2,Fashion,NULL
+3,"Home & Garden",NULL
+4,Sports,NULL
+5,Books,NULL
+6,Smartphones,1
+7,Laptops,1
+8,"Men Clothing",2
+9,"Women Clothing",2
+10,Furniture,3
